@@ -82,7 +82,7 @@ public class Application {
 
 ```
 
-![swagger ui](./assets/images/swagger_ui.PNG)
+![swagger ui](https://github.com/nadeem4/spring_boot_multi_module_framework/blob/main/assets/images/swagger_ui.PNG)
 
 
 ## file-handler
@@ -314,7 +314,7 @@ azure:
     enabled: true
 ```
 
-![swagger ui](./assets/images/json_logs.PNG)
+![swagger ui](https://github.com/nadeem4/spring_boot_multi_module_framework/blob/main/assets/images/json_logs.PNG)
 
 ## security
 
